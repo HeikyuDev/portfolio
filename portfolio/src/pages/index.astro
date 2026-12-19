@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
+---
+<Base title="Nahuel Pedernera Theisen · Backend Java / Spring Jr.">
+<h1>Backend Java / Spring Jr. · Análisis de Requerimientos &amp; Diseño de Software</h1>
+<p class="lead">Estudiante avanzado de Licenciatura en Sistemas de Información y de Analista en Sistemas de Computación (UNaM, FCEQyN). Diseño y construyo sistemas de gestión: desde el relevamiento y los casos de uso hasta el backend en Java y Spring.</p>
+<p class="cta"><a href="#proyectos">Ver proyectos</a><a href="/cv/CV-Nahuel-Pedernera-Theisen-ES-ATS.pdf">CV (ES)</a><a href="/cv/CV-Nahuel-Pedernera-Theisen-EN.pdf">CV (EN)</a><a href="https://github.com/HeikyuDev">GitHub</a><a href="#contacto">Contacto</a></p>
+
+<h2 id="proyectos">Proyectos</h2>
+<div class="projects">
+{projects.map((project) => (
+  <a class="project-card" href={`/proyectos/${project.id}`}>
+    {project.data.image && (
+      <div class="project-card-media">
+        <img src={project.data.image} alt={project.data.imageAlt ?? ''} loading="lazy" />
+      </div>
+    )}
+    <div class="project-card-body">
+      <h3>{project.data.title}</h3>
+      <p>{project.data.summary}</p>
+      <span class="project-card-cta">Ver proyecto →</span>
+    </div>
+  </a>
+))}
+</div>
+
+<h2>Herramientas que uso</h2>
+<div class="stack">
+<h3>Backend</h3><ul class="chips"><li>Java 17 / 21</li><li>Spring Boot</li><li>Spring MVC</li><li>Spring Security</li><li>JPA / Hibernate</li><li>Thymeleaf</li></ul>
+<h3>Datos</h3><ul class="chips"><li>PostgreSQL</li><li>SQL</li><li>Flyway</li></ul>
+<h3>Calidad y entrega</h3><ul class="chips"><li>JUnit</li><li>Git y GitHub</li><li>GitHub Actions</li><li>Maven</li><li>Docker (básico)</li></ul>
+<h3>Análisis y diseño</h3><ul class="chips"><li>Casos de uso</li><li>Diagramas de secuencia (DSS / DSD)</li><li>Modelo de dominio</li><li>Diagrama de clases / UML</li><li>Proceso Unificado</li></ul>
+</div>
+<p>Mi forma de trabajar: relevar con el cliente y documentar el análisis y el diseño antes de escribir código. Mi experiencia web es renderizado del lado del servidor con Thymeleaf; leo inglés técnico (documentación, código y logs).</p>
+
+<h2 id="contacto">Contacto</h2>
+<p><a href="mailto:nahuelpedernera2005@gmail.com">nahuelpedernera2005@gmail.com</a> · <a href="https://linkedin.com/in/nahuel-thomas-pedernera-theisen-336037332">LinkedIn</a> · <a href="https://github.com/HeikyuDev">github.com/HeikyuDev</a></p>
+</Base>

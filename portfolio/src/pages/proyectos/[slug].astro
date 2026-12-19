@@ -1,0 +1,41 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const projects = await getCollection('projects');
+  return projects.map((project) => ({
+    params: { slug: project.id },
+    props: { project },
+  }));
+}
+
+const { project } = Astro.props;
+const { Content } = await render(project);
+const { title, description, lead, links, demosTitle, demosIntro, videos } = project.data;
+---
+<Base title={`${title} · caso de estudio`} description={description}>
+<h1>{title}</h1>
+<p class="lead">{lead}</p>
+{links.length > 0 && (
+  <p class="cta">{links.map((link) => <a href={link.href}>{link.label}</a>)}</p>
+)}
+
+{videos.length > 0 && (
+  <>
+    <h2>{demosTitle}</h2>
+    {demosIntro && <p>{demosIntro}</p>}
+    {videos.map((video) => (
+      <figure class="demo">
+        <video controls muted loop playsinline preload="metadata" poster={video.poster} aria-label={video.ariaLabel}>
+          <source src={video.src} type="video/webm" />
+          Tu navegador no reproduce WebM. <a href={video.src}>Abrí el video</a>.
+        </video>
+        <figcaption><strong>{video.label}</strong> {video.caption}</figcaption>
+      </figure>
+    ))}
+  </>
+)}
+
+<Content />
+</Base>

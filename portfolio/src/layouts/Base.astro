@@ -1,0 +1,27 @@
+---
+import '../styles/global.css';
+const { title, description = 'Backend Java / Spring Jr. · Análisis de Requerimientos y Diseño de Software' } = Astro.props;
+---
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title><meta name="description" content={description}><link rel="icon" href="data:,"></head>
+<body><header><div class="in"><a href="/" style="text-decoration:none;color:inherit"><strong>Nahuel Pedernera Theisen</strong></a>
+<nav><a href="/#proyectos">Proyectos</a><a href="https://github.com/HeikyuDev">GitHub</a></nav></div></header>
+<main><slot/></main>
+<footer><div class="in">nahuelpedernera2005@gmail.com · Cerro Azul, Misiones, Argentina</div></footer>
+<script is:inline>
+const videos = document.querySelectorAll('video');
+if (videos.length) {
+  const io = new IntersectionObserver((entries) => {
+    for (const e of entries) {
+      if (e.isIntersecting) e.target.play().catch(() => {});
+      else e.target.pause();
+    }
+  }, { threshold: 0.25 });
+  videos.forEach((v) => {
+    io.observe(v);
+    v.addEventListener('play', () => videos.forEach((o) => { if (o !== v) o.pause(); }));
+  });
+}
+</script>
+</body></html>
