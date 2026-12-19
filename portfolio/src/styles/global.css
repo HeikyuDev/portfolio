@@ -6,6 +6,7 @@ main,header .in,footer .in{max-width:46rem;margin:0 auto;padding:0 1.25rem}
 header{border-bottom:1px solid var(--line);padding:1rem 0}
 header .in{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-family:system-ui,sans-serif;font-size:.9rem}
 a{color:var(--acc)}nav a{margin-left:1rem;text-decoration:none}
+.back{text-decoration:none;font-weight:600}.back:hover{text-decoration:underline}
 h1,h2,h3{line-height:1.2;font-weight:600}h1{font-size:2rem;margin:2.5rem 0 .5rem}h2{font-size:1.35rem;margin:2.5rem 0 .75rem;border-top:1px solid var(--line);padding-top:1.25rem}
 .lead{font-size:1.1rem;color:var(--mute)}.meta{font-family:system-ui,sans-serif;font-size:.85rem;color:var(--mute)}
 .cta a{display:inline-block;margin:.25rem .5rem .25rem 0;padding:.4rem .8rem;border:1px solid var(--fg);color:var(--fg);text-decoration:none;font-family:system-ui,sans-serif;font-size:.9rem}

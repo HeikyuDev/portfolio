@@ -14,7 +14,7 @@ const { project } = Astro.props;
 const { Content } = await render(project);
 const { title, description, lead, links, demosTitle, demosIntro, videos } = project.data;
 ---
-<Base title={`${title} · caso de estudio`} description={description}>
+<Base title={`${title} · caso de estudio`} description={description} showBack>
 <h1>{title}</h1>
 <p class="lead">{lead}</p>
 {links.length > 0 && (
