@@ -1,6 +1,6 @@
 # Portfolio · Nahuel Pedernera Theisen
 
-Portfolio personal de **Nahuel Pedernera Theisen**, Backend Java / Spring Jr. con foco en **análisis de requerimientos y diseño de software**. Incluye mi CV y dos casos de estudio. Estudiante de 5.º año de Licenciatura en Sistemas de Información, con egreso previsto en 2026 como Analista en Sistemas de Computación.
+Portfolio personal de **Nahuel Pedernera Theisen**, Backend Java / Spring Jr. con foco en **análisis de requerimientos y diseño de software**. Incluye mi CV y dos casos de estudio. Estudiante avanzado de Licenciatura en Sistemas de Información (ingreso a 5.º año en 2027), con egreso previsto en 2027 como Analista en Sistemas de Computación.
 
 El sitio presenta dos casos de estudio con el mismo hilo conductor: **problema real → análisis y artefactos (Proceso Unificado, iterativo) → backend Java + Spring → sistema probado**.
 
@@ -86,4 +86,4 @@ Se declaran en el frontmatter `videos` de cada proyecto y se reproducen embebido
 
 ## Contacto
 
-[github.com/HeikyuDev](https://github.com/HeikyuDev) · [LinkedIn](https://linkedin.com/in/nahuel-thomas-pedernera-theisen-336037332) · [nahuelpedernera2005@gmail.com](mailto:nahuelpedernera2005@gmail.com)
+[github.com/HeikyuDev](https://github.com/HeikyuDev) · [LinkedIn](https://linkedin.com/in/nahuel-pedernera-theisen) · [nahuelpedernera2005@gmail.com](mailto:nahuelpedernera2005@gmail.com)
